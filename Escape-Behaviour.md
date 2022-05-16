@@ -1,4 +1,4 @@
-# Escape Behaviour
+
 To make the Boid Simulation more dynamic and lifelike, we decided that we wanted to add an Escape Behaviour if a Boid detects a Threat. 
 
 ## Related work
