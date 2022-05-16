@@ -8,14 +8,8 @@ Delgado-Mata et. al. [1] extended Reynolds' Boid algorithm to integrate the effe
 
 
 ## Our Implementation
-We implemented a simplified version of Delgado-Mata et. al. proposed implementation. Through collision detection, each boid, can detect threats around it. Depending on the distance to the threat, the fear is calculated. Additionally, the fear of the nearby Boids is added. We simply add the fear of the nearby Flockmates, determined by the distance between them, and don't use virtual pheromones like Delgado-Mata et. al. If a threat is detected, the Boid will steer away from the threat with an increased speed. If a collision and a threat are detected, the boid will not directly steer away from the threat, but will choose a direction which avoids both the collision and the threat. See the video below for a demonstration.
-
-
-
-
-https://user-images.githubusercontent.com/40071882/168558655-56935a02-b66a-40d1-902b-ca0f46b54f95.mp4
-
-
+We implemented a simplified version of Delgado-Mata et. al. proposed implementation. Through collision detection, each boid, can detect threats around it. Depending on the distance to the threat, the fear is calculated. Additionally, the fear of the nearby Boids is added. We simply add the fear of the nearby Flockmates, determined by the distance between them, and don't use virtual pheromones like Delgado-Mata et. al. If a threat is detected, the Boid will steer away from the threat with an increased speed. If a collision and a threat are detected, the boid will not directly steer away from the threat, but will choose a direction which avoids both the collision and the threat. Click the image below to see a video demonstration.
+[![Threat Escape Demo](https://user-images.githubusercontent.com/40071882/168560218-f349303d-65d2-42bf-b2b4-081db2cf8ec0.png)](https://user-images.githubusercontent.com/40071882/168559121-2b25bcad-ae7f-4547-8d17-0c687725ed20.mp4)
 
 
 ## References
