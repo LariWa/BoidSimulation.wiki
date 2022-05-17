@@ -8,8 +8,18 @@ Delgado-Mata et. al. [1] extended Reynolds' Boid algorithm to integrate the effe
 
 
 ## Our Implementation
-We implemented a simplified version of Delgado-Mata et. al. proposed implementation. Through collision detection, each boid, can detect threats around it. Depending on the distance to the threat, the fear is calculated. Additionally, the fear of the nearby Boids is added. We simply add the fear of the nearby Flockmates, determined by the distance between them, and don't use virtual pheromones like Delgado-Mata et. al. If a threat is detected, the Boid will steer away from the threat with an increased speed. If a collision and a threat are detected, the boid will not directly steer away from the threat, but will choose a direction which avoids both the collision and the threat. Click the image below to see a video demonstration.
-[![Threat Escape Demo](https://user-images.githubusercontent.com/40071882/168560218-f349303d-65d2-42bf-b2b4-081db2cf8ec0.png)](https://user-images.githubusercontent.com/40071882/168559121-2b25bcad-ae7f-4547-8d17-0c687725ed20.mp4)
+We implemented a simplified version of Delgado-Mata et. al. proposed implementation. Through raycasting, each boid, can detect threats around it. Depending on the distance to the threat, the fear is calculated. Additionally, the fear of the nearby Boids is added. We simply add the fear of the nearby perceived Flockmates, and don't use virtual pheromones like Delgado-Mata et. al.  
+If a threat is detected, the Boid will steer away from the threat with an increased speed. If a collision and a threat are detected, the boid will not directly steer away from the threat, but will choose a direction, which avoids both the collision and the threat.  
+Click the image below to see a video demonstration.
+
+[![Threat Escape Demo](https://user-images.githubusercontent.com/40071882/168806972-aa51e5a8-2047-4150-ac8c-d97d63203b27.png)](https://user-images.githubusercontent.com/40071882/168806753-8f5aca99-6a5c-44ad-a525-3805613739bd.mp4)
+
+
+
+
+
+
+
 
 
 ## References
