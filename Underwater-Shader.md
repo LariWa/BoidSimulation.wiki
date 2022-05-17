@@ -22,4 +22,4 @@ Next, we created a Depth Effect. For that, we used the Camera Depth Buffer. Depe
 <img src="https://user-images.githubusercontent.com/40071882/168799020-86a60c81-1311-4b09-b019-f7524e2f42db.png" height="200"><p align="center">Figure 3 - Fog Effect</p></p>
 
 ## References
-[1]Peer Play, Underwater World Shaders Tutorial, (Jun. 22, 2018). Accessed: May 17, 2022. [Online Video]. Accessed: May 17, 2022. [Online Video]. Available: https://www.youtube.com/playlist?list=PL3POsQzaCw51Cvlnery3cIabH-YqQtMpa
+[1] Peer Play, Underwater World Shaders Tutorial, (Jun. 22, 2018). Accessed: May 17, 2022. [Online Video]. Accessed: May 17, 2022. [Online Video]. Available: https://www.youtube.com/playlist?list=PL3POsQzaCw51Cvlnery3cIabH-YqQtMpa
