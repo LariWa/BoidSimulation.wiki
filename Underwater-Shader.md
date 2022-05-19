@@ -5,8 +5,8 @@ We first tried to do it on our own, but as we had no previous experience with sh
 ## Implementation
 ### Creation of the Ground
 To create a hilly underwater world, we created a Tesselation Shader. The vertices are offset by a noise in y-direction, which creates the hills. To create the Simplex Noise for the Shader, we used a provided Unity Package by Peer Play. Additionally, the normals are recalculated, so that they don't all face upwards, but match the created terrein. The result can be seen in Figure 1. 
-Later on, we decided to use a terrain with a height-map instead of the Plane with the Ground Noise Shader. This has the advantage, that we can place objects on the ground, and have a collider matching the mesh of the terrain, which allows the Boids to move between the hills.  
-@Andrea macht das so Sinn?
+Later on, we decided to use a terrain with a height-map instead of the Plane with the Ground Noise Shader. This has the advantage, that we can paint objects such as plants onto the ground, and have a collider matching the mesh of the terrain, which allows the Boids to move between the hills.  
+
 <p align="center">
 <img src="https://user-images.githubusercontent.com/40071882/168790911-43575a11-5e4f-4d68-9ded-d2ca0289cef7.png" height="200"><p align="center">Figure 1 - Noise Ground Shader Results</p></p>
 
