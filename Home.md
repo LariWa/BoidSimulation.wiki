@@ -1,2 +1,4 @@
 # Implementation of a realistic underwater environment using Reynolds Flocking Algorithm
 As part of the course DH2121 Computer Graphics and Interaction we worked on a project which focuses on the adaptation of Reynolds Flocking Algorithm and the setup of a suitable environment. Predators, randomly appearing food sources and behaviours such as escaping have been introduced. An underwater world environment has been created in which all the newly introduced adaptations were combined. 
+
+<iframe width="560" height="315" src="https://lariwa.github.io/BoidSimulation/" frameborder="0" allowfullscreen></iframe>
